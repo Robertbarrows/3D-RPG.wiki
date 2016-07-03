@@ -13,7 +13,7 @@
  * Defeating an Enemy in Combat
  * Turning in Missions
  * Gathering Profession Materials
-* Will use the [3D Game Engine](https://github.com/Robertbarrows/Game-Engine)
+* Will use the [3D Game Engine](https://github.com/Robertbarrows/Game-Engine/tree/master/3D-Engine)
 
 # Extensions
 * Add Online Multiplayer functionality
