@@ -1,1 +1,2 @@
 # Hunter Class Information
+A Hunter can choose between the following proficiencies. One that focuses on using the skills of mastering beasts (Huntsman), and the other focuses on using the skills of sharpshooting (Ranger).
