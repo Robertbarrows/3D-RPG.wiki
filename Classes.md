@@ -1,1 +1,2 @@
 # Classes
+Each class has proficiencies which a player will only be able to choose one.  In order to change from one proficiency to another a cost will need to be paid.  When a change is done to a class' proficiency the proficiency is reset with all parts specific to that proficiency are removed.  Until a new proficiency is selected only the basic abilities of the class will be available to use.  There will be no limitations on which proficiency can be chosen; thus a player could choose the proficiency that was reset w/o being reimbursed.  
