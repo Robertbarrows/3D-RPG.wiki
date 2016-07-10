@@ -1,1 +1,2 @@
 # Wizard Class Information
+A Hunter can choose between the following proficiencies. One that focuses on using the knowledge of magic (Magician), and the other focuses on using the knowledge of creatures (Summoner).
