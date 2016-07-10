@@ -1,1 +1,2 @@
 # Knight Class Information
+A Knight can choose between the following proficiencies. One that focuses on using the power of anger (Brute), and the other focuses on using the power of combat experience (Herald).
