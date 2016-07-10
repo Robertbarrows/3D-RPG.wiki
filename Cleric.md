@@ -1,2 +1,2 @@
 # Cleric Class Information
-A Cleric can choose between the following proficiencies.  One that focuses on using the magic of the gods (Worshiper), and the other focuses on using the magic of books (Scribe).
+A Cleric can choose between the following proficiencies.  One that focuses on using the influence of gods (Worshiper), and the other focuses on using the influence of books (Scribe).
