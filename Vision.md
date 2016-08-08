@@ -1,6 +1,11 @@
 # Vision
 * An item base 
-* Support tank dps arch-type 
+* Support tank dps healer arch-type 
+ * Talents will be player based
+ * Specializations will be character based
+ * Changing between different preset specializations and talents
+  * In combat this will have a cool-down
+  * Out of combat no cool-down
 * All classes will be able to be all arch-types 
 * Will be real time
 * Weapons will have a range that an individual attack's damage will fall inside
